@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fast Food Express</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<img src="img/ban.jpg">
+
+<div>
+
+<h1>TARTAROS</h1>
+
+<p>La mejor comida rápida</p>
+
+</div>
+
+</div>
+
+<div class="busqueda">
+
+<input
+type="text"
+id="buscar"
+placeholder="Buscar producto...">
+
+<i class="fa fa-search"></i>
+
+</div>
+
+<div class="iconos">
+
+<button id="btnCarrito">
+
+<i class="fa fa-shopping-cart"></i>
+
+<span id="contador">0</span>
+
+</button>
+
+</div>
+
+</header>
+
+<section class="banner">
+
+<div class="overlay">
+
+<h2>¡Hood!</h2>
+
+<p>Hoosler</p>
+
+<a href="#productos">
+
+<button>
+
+Ver Menú
+
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+<nav>
+
+<button class="activo" onclick="filtrar('Todos')">
+
+Todos
+
+</button>
+
+<button onclick="filtrar('Hamburguesas')">
+
+Hamburguesas
+
+</button>
+
+<button onclick="filtrar('Papas')">
+
+Papas
+
+</button>
+
+<button onclick="filtrar('Parrilla')">
+
+Parrilla
+
+</button>
+
+<button onclick="filtrar('Bebidas')">
+
+Bebidas
+
+</button>
+
+<button onclick="filtrar('Extras')">
+
+Extras
+
+</button>
+
+</nav>
+
+<main>
+
+<section id="productos">
+
+</section>
+
+</main>
+
+<aside id="panelCarrito">
+
+<div class="cabeceraCarrito">
+
+<h2>
+
+Mi Pedido
+
+</h2>
+
+<button id="cerrarCarrito">
+
+×
+
+</button>
+
+</div>
+
+<div id="listaCarrito">
+
+</div>
+
+<div class="pieCarrito">
+
+<h3>
+
+Total:
+$<span id="total">
+
+0.00
+
+</span>
+
+</h3>
+
+<button id="vaciar">
+
+Vaciar carrito
+
+</button>
+
+<button id="whatsapp">
+
+<i class="fab fa-whatsapp"></i>
+
+Enviar pedido
+
+</button>
+
+</div>
+
+</aside>
+
+<div id="fondoOscuro"></div>
+
+<footer>
+
+<p>
+
+© 2026 Fast Food Express
+
+</p>
+
+</footer>
+
+<script src="js/productos.js"></script>
+
+<script src="js/carrito.js"></script>
+
+<script src="js/app.js"></script>
+
+</body>
+
+</html>
